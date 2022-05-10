@@ -31,5 +31,3 @@ Beispiel:
 ```
 topic: 1
 ```
-
-
