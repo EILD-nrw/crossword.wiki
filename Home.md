@@ -1,1 +1,3 @@
-Welcome to the crossword wiki!
+Willkommen zum Kreuzworträtsel Wiki.
+
+Auf den folgenden Seiten finden Sie verschiedene Informationen zur Installation, Wartung und Erweiterung des Trainers.
